@@ -144,18 +144,3 @@ The shared comparison protocol is described in
 The BioOpenIE dataset, self-training scripts, trained checkpoints, and generated graph artifacts are being prepared for release.
 
 *[Coming Soon: The code will be uploaded shortly]*
-
-## Citation
-
-If you find our work helpful, please cite our paper:
-
-```bibtex
-@article{zheng2026autobiokg,
-  title={Automating Biomedical Knowledge Graph Construction For Context-aware Scientific Inference},
-  author={Zheng, Yikai and Liu, Wanquan and Zeng, Bi and Feng, Yichun and Du, Xiawei and Zhou, Lu and Li, Yixue},
-  journal={bioRxiv},
-  year={2026},
-  doi={https://doi.org/10.64898/2026.01.14.699420},
-  url={https://www.biorxiv.org/content/10.64898/2026.01.14.699420v1}
-}
-```
