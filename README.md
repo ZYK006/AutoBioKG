@@ -38,7 +38,7 @@ Each method built one shared graph from the same BioASQ snippets pooled across 7
 
 All four graphs were queried with the same question entities and KG-RAG settings. GPT-4o-mini extracted the question entities and generated answers using only the retrieved graph context. Unanswered questions remained in the evaluation.
 
-#### Yes/No (200 questions)
+#### Yes/No
 
 | Graph | Accuracy | Macro-F1 | F1 Yes | F1 No |
 | --- | ---: | ---: | ---: | ---: |
@@ -47,7 +47,7 @@ All four graphs were queried with the same question entities and KG-RAG settings
 | iText2KG | 0.5150 | 0.4721 | 0.6226 | 0.3217 |
 | **AutoBioKG** | **0.8600** | **0.8053** | **0.9085** | **0.7021** |
 
-#### Factoid (200 questions)
+#### Factoid
 
 | Graph | Strict accuracy | Lenient accuracy |
 | --- | ---: | ---: |
@@ -56,7 +56,7 @@ All four graphs were queried with the same question entities and KG-RAG settings
 | iText2KG | 0.1600 | 0.1700 |
 | **AutoBioKG** | **0.3800** | **0.4550** |
 
-#### List (184 questions)
+#### List
 
 | Graph | Mean precision | Mean recall | Mean F1 |
 | --- | ---: | ---: | ---: |
@@ -65,7 +65,7 @@ All four graphs were queried with the same question entities and KG-RAG settings
 | iText2KG | 0.2672 | 0.2149 | 0.2199 |
 | **AutoBioKG** | 0.3781 | **0.3074** | **0.3149** |
 
-#### Summary (200 questions)
+#### Summary
 
 | Graph | ROUGE-2 recall | ROUGE-2 F1 | ROUGE-SU4 recall | ROUGE-SU4 F1 |
 | --- | ---: | ---: | ---: | ---: |
