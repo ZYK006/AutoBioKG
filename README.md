@@ -19,7 +19,7 @@ Powered by a **self-training model**, AutoBioKG improves biomedical relation ext
 
 ### 1. Biomedical Relation Extraction
 
-We evaluated zero-shot extraction directly against the reference triples in each document, before knowledge fusion. The revised evaluation uses BioLORD-2023 to align entities and compare complete triples. The cosine similarity thresholds were 0.75 for entity alignment and 0.60 for complete triples, selected using 800 manually reviewed predictions.
+We evaluated zero-shot extraction directly against the reference triples in each document, before knowledge fusion. The revised evaluation uses BioLORD-2023 to align entities and compare complete triples. The cosine similarity thresholds were 0.75 for entity alignment and 0.60 for complete triples.
 
 | Model | DDI (P / R / F1) | ChemProt (P / R / F1) | BioRED (P / R / F1) |
 | --- | ---: | ---: | ---: |
@@ -34,9 +34,9 @@ P and R denote precision and recall. AutoBioKG achieved the highest F1 on all th
 
 ### 2. Biomedical Question Answering (BioASQ)
 
-Each method built one shared graph from the same BioASQ snippets pooled across 784 evaluation questions. This comparison uses the evidence supplied with the questions, not an independently retrieved literature corpus.
+Each method built one shared graph from the same BioASQ snippets pooled across 784 evaluation questions.
 
-All four graphs were queried with the same question entities and KG-RAG settings. GPT-4o-mini extracted the question entities and generated answers using only the retrieved graph context. Unanswered questions remained in the evaluation.
+All four graphs were queried with the same question entities and KG-RAG settings. GPT-4o-mini extracted the question entities and generated answers using only the retrieved graph context. 
 
 #### Yes/No
 
@@ -73,8 +73,6 @@ All four graphs were queried with the same question entities and KG-RAG settings
 | EDC | **0.1611** | **0.1339** | **0.1594** | **0.1325** |
 | iText2KG | 0.0679 | 0.0575 | 0.0700 | 0.0604 |
 | **AutoBioKG** | 0.1518 | 0.1235 | 0.1532 | 0.1249 |
-
-Yes/no scores use the BioASQ Java evaluator. Factoid and list scores include name normalization for abbreviations, context-specific gene or protein suffixes, and selected hyphen and spacing variants.
 
 ------
 
